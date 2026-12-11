@@ -1,0 +1,11 @@
+# STM32CubeIDE derleme çıktıları
+Debug/
+Release/
+
+# Bilgisayara özel hata ayıklama ayarları
+*.launch
+
+# Editör ve işletim sistemi dosyaları
+.vscode/
+.metadata/
+.DS_Store

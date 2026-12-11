@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1260" viewBox="0 0 1600 1260">
+<style>
+  text { font-family: Arial, sans-serif; }
+</style>
+<rect width="1600" height="1260" fill="white"/>
+
+<!-- TITLE -->
+<text x="800" y="24" text-anchor="middle" font-size="13" font-weight="bold" fill="#000000">STM32F103C8T6 + MCP2551 — 3 Düğümlü CAN Bus Sistemi (500 kbps)</text>
+
+<!-- =================== NODE1 =================== -->
+<text x="20" y="56" text-anchor="start" font-size="12" font-weight="bold" fill="#000099">NODE1 — SENSÖR</text>
+
+<!-- HC-SR04 -->
+<rect x="40" y="68" width="118" height="100" fill="white" stroke="#000099" stroke-width="2"/>
+<text x="99" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#000099">HC-SR04</text>
+<text x="99" y="104" text-anchor="middle" font-size="7" fill="#000099">Ultrasonik Sensör</text>
+<line x1="158" y1="103" x2="178" y2="103" stroke="#000099" stroke-width="1"/>
+<line x1="158" y1="121" x2="178" y2="121" stroke="#000099" stroke-width="1"/>
+<line x1="158" y1="139" x2="178" y2="139" stroke="#000099" stroke-width="1"/>
+<line x1="158" y1="157" x2="178" y2="157" stroke="#000099" stroke-width="1"/>
+<text x="154" y="107" text-anchor="end" font-size="7" fill="#000099">VCC</text>
+<text x="154" y="125" text-anchor="end" font-size="7" fill="#000099">TRIG</text>
+<text x="154" y="143" text-anchor="end" font-size="7" fill="#000099">ECHO</text>
+<text x="154" y="161" text-anchor="end" font-size="7" fill="#000099">GND</text>
+
+<!-- STM32_1 -->
+<rect x="220" y="65" width="212" height="296" fill="white" stroke="#000099" stroke-width="2"/>
+<text x="326" y="97" text-anchor="middle" font-size="10" font-weight="bold" fill="#000099">STM32F103C8T6</text>
+<line x1="220" y1="87" x2="200" y2="87" stroke="#000099" stroke-width="1"/>
+<line x1="220" y1="106" x2="200" y2="106" stroke="#000099" stroke-width="1"/>
+<line x1="220" y1="180" x2="200" y2="180" stroke="#000099" stroke-width="1"/>
+<line x1="220" y1="199" x2="200" y2="199" stroke="#000099" stroke-width="1"/>
+<line x1="220" y1="336" x2="200" y2="336" stroke="#000099" stroke-width="1"/>
+<text x="224" y="91" text-anchor="start" font-size="7" fill="#000099">3V3</text>
+<text x="224" y="110" text-anchor="start" font-size="7" fill="#000099">GND</text>
+<text x="224" y="184" text-anchor="start" font-size="7" fill="#000099">PA0 (TRIG)</text>
+<text x="224" y="203" text-anchor="start" font-size="7" fill="#000099">PA1 (ECHO)</text>
+<text x="224" y="340" text-anchor="start" font-size="7" fill="#000099">PC13</text>
+<line x1="432" y1="180" x2="452" y2="180" stroke="#000099" stroke-width="1"/>
+<line x1="432" y1="199" x2="452" y2="199" stroke="#000099" stroke-width="1"/>
+<text x="428" y="184" text-anchor="end" font-size="7" fill="#000099">PB8 (CAN_RX)</text>
+<text x="428" y="203" text-anchor="end" font-size="7" fill="#000099">PB9 (CAN_TX)</text>
+
+<!-- MCP2551_1 -->
+<rect x="470" y="108" width="114" height="124" fill="white" stroke="#000099" stroke-width="2"/>
+<text x="527" y="130" text-anchor="middle" font-size="9" font-weight="bold" fill="#000099">MCP2551</text>
+<line x1="470" y1="148" x2="450" y2="148" stroke="#000099" stroke-width="1"/>
+<line x1="470" y1="166" x2="450" y2="166" stroke="#000099" stroke-width="1"/>
+<line x1="470" y1="184" x2="450" y2="184" stroke="#000099" stroke-width="1"/>
+<line x1="470" y1="202" x2="450" y2="202" stroke="#000099" stroke-width="1"/>
+<text x="474" y="152" text-anchor="start" font-size="7" fill="#000099">TXD(1)</text>
+<text x="474" y="170" text-anchor="start" font-size="7" fill="#000099">GND(2)</text>
+<text x="474" y="188" text-anchor="start" font-size="7" fill="#000099">VCC(3)</text>
+<text x="474" y="206" text-anchor="start" font-size="7" fill="#000099">RXD(4)</text>
+<line x1="584" y1="148" x2="604" y2="148" stroke="#000099" stroke-width="1"/>
+<line x1="584" y1="166" x2="604" y2="166" stroke="#000099" stroke-width="1"/>
+<line x1="584" y1="184" x2="604" y2="184" stroke="#000099" stroke-width="1"/>
+<line x1="584" y1="202" x2="604" y2="202" stroke="#000099" stroke-width="1"/>
+<text x="580" y="152" text-anchor="end" font-size="7" fill="#000099">Vref(5)</text>
+<text x="580" y="170" text-anchor="end" font-size="7" fill="#000099">CANL(6)</text>
+<text x="580" y="188" text-anchor="end" font-size="7" fill="#000099">CANH(7)</text>
+<text x="580" y="206" text-anchor="end" font-size="7" fill="#000099">RS(8)</text>
+
+<!-- NODE1 bağlantı kabloları -->
+<polyline points="178,121 206,121 206,180 220,180" fill="none" stroke="#000099" stroke-width="1"/>
+<polyline points="178,139 211,139 211,199 220,199" fill="none" stroke="#000099" stroke-width="1"/>
+<polyline points="452,199 463,199 463,148 470,148" fill="none" stroke="#000099" stroke-width="1"/>
+<polyline points="452,180 458,180 458,202 470,202" fill="none" stroke="#000099" stroke-width="1"/>
+<line x1="604" y1="184" x2="640" y2="184" stroke="#CC0000" stroke-width="2"/>
+<line x1="604" y1="166" x2="657" y2="166" stroke="#0000CC" stroke-width="2"/>
+<line x1="604" y1="202" x2="626" y2="202" stroke="#000099" stroke-width="1"/>
+
+<!-- NODE1 güç etiketleri -->
+<text x="198" y="91" text-anchor="end" font-size="8" font-weight="bold" fill="#CC0000">+3,3V</text>
+<text x="198" y="110" text-anchor="end" font-size="8" font-weight="bold" fill="#CC0000">GND</text>
+<text x="448" y="170" text-anchor="end" font-size="8" font-weight="bold" fill="#CC0000">GND</text>
+<text x="448" y="188" text-anchor="end" font-size="8" font-weight="bold" fill="#CC0000">+5V</text>
+<text x="628" y="206" text-anchor="start" font-size="8" font-weight="bold" fill="#CC0000">GND</text>
+<text x="180" y="107" text-anchor="start" font-size="8" font-weight="bold" fill="#CC0000">+5V</text>
+<text x="180" y="161" text-anchor="start" font-size="8" font-weight="bold" fill="#CC0000">GND</text>
+
+<!-- NODE1 PC13 LED göstergesi -->
+<polyline points="200,336 200,384 240,384" fill="none" stroke="#000099" stroke-width="1"/>
+<rect x="240" y="376" width="52" height="16" fill="white" stroke="#000099" stroke-width="1"/>
+<text x="266" y="387" text-anchor="middle" font-size="8" fill="#000099">220Ω</text>
+<line x1="292" y1="384" x2="316" y2="384" stroke="#000099" stroke-width="1"/>
+<polygon points="316,376 316,392 332,384" fill="#FF4444" stroke="#CC0000" stroke-width="1"/>
+<line x1="332" y1="376" x2="332" y2="392" stroke="#CC0000" stroke-width="1.5"/>
+<text x="336" y="389" text-anchor="start" font-size="8" fill="#000099">LED_HB</text>
+<line x1="336" y1="384" x2="370" y2="384" stroke="#000099" stroke-width="1"/>
+<text x="372" y="388" text-anchor="start" font-size="8" font-weight="bold" fill="#CC0000">GND</text>
+
+<!-- =================== NODE3 =================== -->
+<line x1="20" y1="412" x2="710" y2="412" stroke="#AAAAAA" stroke-width="0.5" stroke-dasharray="4,4"/>
+<text x="20" y="426" text-anchor="start" font-size="12" font-weight="bold" fill="#000099">NODE3 — FREN</text>
+
+<!-- Fren Butonu -->
+<rect x="40" y="440" width="118" height="88" fill="white" stroke="#000099" stroke-width="2"/>
+<text x="99" y="466" text-anchor="middle" font-size="9" font-weight="bold" fill="#000099">FREN BUTONU</text>
+<text x="99" y="480" text-anchor="middle" font-size="7" fill="#000099">PA0, dahili pull-up</text>
+<line x1="158" y1="462" x2="178" y2="462" stroke="#000099" stroke-width="1"/>
+<line x1="158" y1="492" x2="178" y2="492" stroke="#000099" stroke-width="1"/>
+<text x="154" y="466" text-anchor="end" font-size="7" fill="#000099">OUT</text>
+<text x="154" y="496" text-anchor="end" font-size="7" fill="#000099">GND</text>
+
+<!-- STM32_3 -->
+<rect x="220" y="430" width="212" height="292" fill="white" stroke="#000099" stroke-width="2"/>
+<text x="326" y="462" text-anchor="middle" font-size="10" font-weight="bold" fill="#000099">STM32F103C8T6</text>
+<line x1="220" y1="452" x2="200" y2="452" stroke="#000099" stroke-width="1"/>
+<line x1="220" y1="471" x2="200" y2="471" stroke="#000099" stroke-width="1"/>
+<line x1="220" y1="544" x2="200" y2="544" stroke="#000099" stroke-width="1"/>
+<line x1="220" y1="697" x2="200" y2="697" stroke="#000099" stroke-width="1"/>
+<text x="224" y="456" text-anchor="start" font-size="7" fill="#000099">3V3</text>
+<text x="224" y="475" text-anchor="start" font-size="7" fill="#000099">GND</text>
+<text x="224" y="548" text-anchor="start" font-size="7" fill="#000099">PA0 (BTN)</text>
+<text x="224" y="701" text-anchor="start" font-size="7" fill="#000099">PC13</text>
+<line x1="432" y1="544" x2="452" y2="544" stroke="#000099" stroke-width="1"/>
+<line x1="432" y1="563" x2="452" y2="563" stroke="#000099" stroke-width="1"/>
+<text x="428" y="548" text-anchor="end" font-size="7" fill="#000099">PB8 (CAN_RX)</text>
+<text x="428" y="567" text-anchor="end" font-size="7" fill="#000099">PB9 (CAN_TX)</text>
+
+<!-- MCP2551_3 -->
+<rect x="470" y="472" width="114" height="124" fill="white" stroke="#000099" stroke-width="2"/>
+<text x="527" y="494" text-anchor="middle" font-size="9" font-weight="bold" fill="#000099">MCP2551</text>
+<line x1="470" y1="512" x2="450" y2="512" stroke="#000099" stroke-width="1"/>
+<line x1="470" y1="530" x2="450" y2="530" stroke="#000099" stroke-width="1"/>
+<line x1="470" y1="548" x2="450" y2="548" stroke="#000099" stroke-width="1"/>
+<line x1="470" y1="566" x2="450" y2="566" stroke="#000099" stroke-width="1"/>
+<text x="474" y="516" text-anchor="start" font-size="7" fill="#000099">TXD(1)</text>
+<text x="474" y="534" text-anchor="start" font-size="7" fill="#000099">GND(2)</text>
+<text x="474" y="552" text-anchor="start" font-size="7" fill="#000099">VCC(3)</text>
+<text x="474" y="570" text-anchor="start" font-size="7" fill="#000099">RXD(4)</text>
+<line x1="584" y1="512" x2="604" y2="512" stroke="#000099" stroke-width="1"/>
+<line x1="584" y1="530" x2="604" y2="530" stroke="#000099" stroke-width="1"/>
+<line x1="584" y1="548" x2="604" y2="548" stroke="#000099" stroke-width="1"/>
+<line x1="584" y1="566" x2="604" y2="566" stroke="#000099" stroke-width="1"/>
+<text x="580" y="516" text-anchor="end" font-size="7" fill="#000099">Vref(5)</text>
+<text x="580" y="534" text-anchor="end" font-size="7" fill="#000099">CANL(6)</text>
+<text x="580" y="552" text-anchor="end" font-size="7" fill="#000099">CANH(7)</text>
+<text x="580" y="570" text-anchor="end" font-size="7" fill="#000099">RS(8)</text>
+
+<!-- NODE3 bağlantı kabloları -->
+<polyline points="178,462 206,462 206,544 220,544" fill="none" stroke="#000099" stroke-width="1"/>
+<polyline points="452,563 463,563 463,512 470,512" fill="none" stroke="#000099" stroke-width="1"/>
+<polyline points="452,544 458,544 458,566 470,566" fill="none" stroke="#000099" stroke-width="1"/>
+<line x1="604" y1="548" x2="640" y2="548" stroke="#CC0000" stroke-width="2"/>
+<line x1="604" y1="530" x2="657" y2="530" stroke="#0000CC" stroke-width="2"/>
+<line x1="604" y1="566" x2="626" y2="566" stroke="#000099" stroke-width="1"/>
+
+<!-- NODE3 güç etiketleri -->
+<text x="198" y="456" text-anchor="end" font-size="8" font-weight="bold" fill="#CC0000">+3,3V</text>
+<text x="198" y="475" text-anchor="end" font-size="8" font-weight="bold" fill="#CC0000">GND</text>
+<text x="448" y="534" text-anchor="end" font-size="8" font-weight="bold" fill="#CC0000">GND</text>
+<text x="448" y="552" text-anchor="end" font-size="8" font-weight="bold" fill="#CC0000">+5V</text>
+<text x="628" y="570" text-anchor="start" font-size="8" font-weight="bold" fill="#CC0000">GND</text>
+<text x="180" y="496" text-anchor="start" font-size="8" font-weight="bold" fill="#CC0000">GND</text>
+
+<!-- NODE3 PC13 LED göstergesi -->
+<polyline points="200,697 200,745 240,745" fill="none" stroke="#000099" stroke-width="1"/>
+<rect x="240" y="737" width="52" height="16" fill="white" stroke="#000099" stroke-width="1"/>
+<text x="266" y="748" text-anchor="middle" font-size="8" fill="#000099">220Ω</text>
+<line x1="292" y1="745" x2="316" y2="745" stroke="#000099" stroke-width="1"/>
+<polygon points="316,737 316,753 332,745" fill="#FF4444" stroke="#CC0000" stroke-width="1"/>
+<line x1="332" y1="737" x2="332" y2="753" stroke="#CC0000" stroke-width="1.5"/>
+<text x="336" y="750" text-anchor="start" font-size="8" fill="#000099">LED_HB</text>
+<line x1="336" y1="745" x2="370" y2="745" stroke="#000099" stroke-width="1"/>
+<text x="372" y="749" text-anchor="start" font-size="8" font-weight="bold" fill="#CC0000">GND</text>
+
+<!-- =================== NODE4 =================== -->
+<line x1="20" y1="773" x2="710" y2="773" stroke="#AAAAAA" stroke-width="0.5" stroke-dasharray="4,4"/>
+<text x="20" y="787" text-anchor="start" font-size="12" font-weight="bold" fill="#000099">NODE4 — LED</text>
+
+<!-- LED1-LED4 bloğu -->
+<rect x="40" y="802" width="118" height="118" fill="white" stroke="#000099" stroke-width="2"/>
+<text x="99" y="824" text-anchor="middle" font-size="9" font-weight="bold" fill="#000099">LED1 – LED4</text>
+<text x="99" y="838" text-anchor="middle" font-size="7" fill="#000099">330Ω → LED → GND</text>
+<line x1="158" y1="852" x2="178" y2="852" stroke="#000099" stroke-width="1"/>
+<line x1="158" y1="870" x2="178" y2="870" stroke="#000099" stroke-width="1"/>
+<line x1="158" y1="888" x2="178" y2="888" stroke="#000099" stroke-width="1"/>
+<line x1="158" y1="906" x2="178" y2="906" stroke="#000099" stroke-width="1"/>
+<text x="154" y="856" text-anchor="end" font-size="7" fill="#000099">LED1</text>
+<text x="154" y="874" text-anchor="end" font-size="7" fill="#000099">LED2</text>
+<text x="154" y="892" text-anchor="end" font-size="7" fill="#000099">LED3</text>
+<text x="154" y="910" text-anchor="end" font-size="7" fill="#000099">LED4</text>
+
+<!-- STM32_4 -->
+<rect x="220" y="793" width="212" height="318" fill="white" stroke="#000099" stroke-width="2"/>
+<text x="326" y="825" text-anchor="middle" font-size="10" font-weight="bold" fill="#000099">STM32F103C8T6</text>
+<line x1="220" y1="815" x2="200" y2="815" stroke="#000099" stroke-width="1"/>
+<line x1="220" y1="834" x2="200" y2="834" stroke="#000099" stroke-width="1"/>
+<line x1="220" y1="907" x2="200" y2="907" stroke="#000099" stroke-width="1"/>
+<line x1="220" y1="926" x2="200" y2="926" stroke="#000099" stroke-width="1"/>
+<line x1="220" y1="945" x2="200" y2="945" stroke="#000099" stroke-width="1"/>
+<line x1="220" y1="964" x2="200" y2="964" stroke="#000099" stroke-width="1"/>
+<line x1="220" y1="1079" x2="200" y2="1079" stroke="#000099" stroke-width="1"/>
+<text x="224" y="819" text-anchor="start" font-size="7" fill="#000099">3V3</text>
+<text x="224" y="838" text-anchor="start" font-size="7" fill="#000099">GND</text>
+<text x="224" y="911" text-anchor="start" font-size="7" fill="#000099">PA0 (LED1)</text>
+<text x="224" y="930" text-anchor="start" font-size="7" fill="#000099">PA1 (LED2)</text>
+<text x="224" y="949" text-anchor="start" font-size="7" fill="#000099">PA2 (LED3)</text>
+<text x="224" y="968" text-anchor="start" font-size="7" fill="#000099">PA3 (LED4)</text>
+<text x="224" y="1083" text-anchor="start" font-size="7" fill="#000099">PC13</text>
+<line x1="432" y1="907" x2="452" y2="907" stroke="#000099" stroke-width="1"/>
+<line x1="432" y1="926" x2="452" y2="926" stroke="#000099" stroke-width="1"/>
+<text x="428" y="911" text-anchor="end" font-size="7" fill="#000099">PB8 (CAN_RX)</text>
+<text x="428" y="930" text-anchor="end" font-size="7" fill="#000099">PB9 (CAN_TX)</text>
+
+<!-- MCP2551_4 -->
+<rect x="470" y="835" width="114" height="124" fill="white" stroke="#000099" stroke-width="2"/>
+<text x="527" y="857" text-anchor="middle" font-size="9" font-weight="bold" fill="#000099">MCP2551</text>
+<line x1="470" y1="875" x2="450" y2="875" stroke="#000099" stroke-width="1"/>
+<line x1="470" y1="893" x2="450" y2="893" stroke="#000099" stroke-width="1"/>
+<line x1="470" y1="911" x2="450" y2="911" stroke="#000099" stroke-width="1"/>
+<line x1="470" y1="929" x2="450" y2="929" stroke="#000099" stroke-width="1"/>
+<text x="474" y="879" text-anchor="start" font-size="7" fill="#000099">TXD(1)</text>
+<text x="474" y="897" text-anchor="start" font-size="7" fill="#000099">GND(2)</text>
+<text x="474" y="915" text-anchor="start" font-size="7" fill="#000099">VCC(3)</text>
+<text x="474" y="933" text-anchor="start" font-size="7" fill="#000099">RXD(4)</text>
+<line x1="584" y1="875" x2="604" y2="875" stroke="#000099" stroke-width="1"/>
+<line x1="584" y1="893" x2="604" y2="893" stroke="#000099" stroke-width="1"/>
+<line x1="584" y1="911" x2="604" y2="911" stroke="#000099" stroke-width="1"/>
+<line x1="584" y1="929" x2="604" y2="929" stroke="#000099" stroke-width="1"/>
+<text x="580" y="879" text-anchor="end" font-size="7" fill="#000099">Vref(5)</text>
+<text x="580" y="897" text-anchor="end" font-size="7" fill="#000099">CANL(6)</text>
+<text x="580" y="915" text-anchor="end" font-size="7" fill="#000099">CANH(7)</text>
+<text x="580" y="933" text-anchor="end" font-size="7" fill="#000099">RS(8)</text>
+
+<!-- NODE4 bağlantı kabloları -->
+<polyline points="178,852 206,852 206,907 220,907" fill="none" stroke="#000099" stroke-width="1"/>
+<polyline points="178,870 209,870 209,926 220,926" fill="none" stroke="#000099" stroke-width="1"/>
+<polyline points="178,888 212,888 212,945 220,945" fill="none" stroke="#000099" stroke-width="1"/>
+<polyline points="178,906 215,906 215,964 220,964" fill="none" stroke="#000099" stroke-width="1"/>
+<polyline points="452,926 463,926 463,875 470,875" fill="none" stroke="#000099" stroke-width="1"/>
+<polyline points="452,907 458,907 458,929 470,929" fill="none" stroke="#000099" stroke-width="1"/>
+<line x1="604" y1="911" x2="640" y2="911" stroke="#CC0000" stroke-width="2"/>
+<line x1="604" y1="893" x2="657" y2="893" stroke="#0000CC" stroke-width="2"/>
+<line x1="604" y1="929" x2="626" y2="929" stroke="#000099" stroke-width="1"/>
+
+<!-- NODE4 güç etiketleri -->
+<text x="198" y="819" text-anchor="end" font-size="8" font-weight="bold" fill="#CC0000">+3,3V</text>
+<text x="198" y="838" text-anchor="end" font-size="8" font-weight="bold" fill="#CC0000">GND</text>
+<text x="448" y="897" text-anchor="end" font-size="8" font-weight="bold" fill="#CC0000">GND</text>
+<text x="448" y="915" text-anchor="end" font-size="8" font-weight="bold" fill="#CC0000">+5V</text>
+<text x="628" y="933" text-anchor="start" font-size="8" font-weight="bold" fill="#CC0000">GND</text>
+
+<!-- NODE4 PC13 LED göstergesi -->
+<polyline points="200,1079 200,1127 240,1127" fill="none" stroke="#000099" stroke-width="1"/>
+<rect x="240" y="1119" width="52" height="16" fill="white" stroke="#000099" stroke-width="1"/>
+<text x="266" y="1130" text-anchor="middle" font-size="8" fill="#000099">220Ω</text>
+<line x1="292" y1="1127" x2="316" y2="1127" stroke="#000099" stroke-width="1"/>
+<polygon points="316,1119 316,1135 332,1127" fill="#FF4444" stroke="#CC0000" stroke-width="1"/>
+<line x1="332" y1="1119" x2="332" y2="1135" stroke="#CC0000" stroke-width="1.5"/>
+<text x="336" y="1132" text-anchor="start" font-size="8" fill="#000099">LED_HB</text>
+<line x1="336" y1="1127" x2="370" y2="1127" stroke="#000099" stroke-width="1"/>
+<text x="372" y="1131" text-anchor="start" font-size="8" font-weight="bold" fill="#CC0000">GND</text>
+
+<!-- =================== CAN BUS =================== -->
+<!-- CANH (kırmızı dikey hat) -->
+<line x1="640" y1="38" x2="640" y2="1155" stroke="#CC0000" stroke-width="3"/>
+<!-- CANL (mavi dikey hat) -->
+<line x1="657" y1="38" x2="657" y2="1155" stroke="#0000CC" stroke-width="3"/>
+
+<!-- Etiketler -->
+<text x="640" y="32" text-anchor="middle" font-size="9" font-weight="bold" fill="#CC0000">CANH</text>
+<text x="657" y="32" text-anchor="middle" font-size="9" font-weight="bold" fill="#0000CC">CANL</text>
+
+<!-- 120Ω üst sonlandırma -->
+<rect x="627" y="38" width="42" height="20" fill="#eeeeee" stroke="#000099" stroke-width="2"/>
+<text x="648" y="51" text-anchor="middle" font-size="8" font-weight="bold" fill="#000099">120Ω</text>
+
+<!-- 120Ω alt sonlandırma -->
+<rect x="627" y="1145" width="42" height="20" fill="#eeeeee" stroke="#000099" stroke-width="2"/>
+<text x="648" y="1158" text-anchor="middle" font-size="8" font-weight="bold" fill="#000099">120Ω</text>
+
+<!-- Junction noktaları CANH -->
+<circle cx="640" cy="184" r="4" fill="#CC0000"/>
+<circle cx="640" cy="548" r="4" fill="#CC0000"/>
+<circle cx="640" cy="911" r="4" fill="#CC0000"/>
+
+<!-- Junction noktaları CANL -->
+<circle cx="657" cy="166" r="4" fill="#0000CC"/>
+<circle cx="657" cy="530" r="4" fill="#0000CC"/>
+<circle cx="657" cy="893" r="4" fill="#0000CC"/>
+
+<!-- CAN BUS alt etiketi -->
+<text x="648" y="1178" text-anchor="middle" font-size="11" font-weight="bold" fill="#000000">CAN BUS — 500 kbps</text>
+<text x="648" y="1194" text-anchor="middle" font-size="8" fill="#555555">Prescaler=4, BS1=13TQ, BS2=4TQ @ 36MHz APB1</text>
+
+<!-- AFIO remap notu -->
+<text x="800" y="1240" text-anchor="middle" font-size="9" fill="#444444">CAN Remap: PB8 (CAN_RX) / PB9 (CAN_TX)  —  MCP2551 RS pini GND'ye bağlı (normal mod)  —  Güç: STM32 3,3V | MCP2551 5V</text>
+
+</svg>
